@@ -1,0 +1,10 @@
+category,sub_category,orders,units_sold,revenue,profit,margin_pct,avg_discount_pct
+Furniture,Tables,5645,27947,9034690.52,4079156.25,45.15,5.03
+Office Supplies,Paper,5467,27458,8228461.55,3234622.29,39.31,5.02
+Technology,Phones,5547,27586,7521838.45,3350294.29,44.54,4.94
+Office Supplies,Storage,5431,27174,7253491.97,3333403.14,45.96,5.01
+Technology,Machines,5526,27442,7217724.53,3477861.41,48.19,5.05
+Office Supplies,Binders,5584,27831,6897394.35,2741579.75,39.75,5.06
+Technology,Accessories,5687,28426,6786365.22,3024230.5,44.56,5.03
+Furniture,Chairs,5518,27675,6305993.59,2264780.33,35.91,4.89
+Furniture,Bookcases,5595,28006,5614401.13,2067789.32,36.83,5.04
